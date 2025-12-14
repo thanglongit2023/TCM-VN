@@ -1,0 +1,5 @@
+{
+  "name": "Clinic TCM VN",
+  "description": "Ứng dụng quản lý phòng khám Y học cổ truyền Việt Nam. Quản lý bệnh nhân, lượt khám, phác đồ điều trị và thống kê.",
+  "requestFramePermissions": []
+}
